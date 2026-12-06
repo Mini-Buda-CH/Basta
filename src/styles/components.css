@@ -1,0 +1,294 @@
+/* Componentes: tarjetas, botones, formularios y jugadores. */
+
+/* Tarjetas */
+.card {
+  border-radius: var(--r-panel);
+  padding: 24px;
+  color: var(--snow);
+}
+.card-purple {
+  background: linear-gradient(135deg, var(--purple-start) 0%, var(--purple-end) 100%);
+}
+.card-green {
+  background: linear-gradient(135deg, var(--green-start) 0%, var(--green-end) 100%);
+}
+.card-orange {
+  background: linear-gradient(135deg, var(--orange-start) 0%, var(--orange-end) 100%);
+}
+.card-dark {
+  background: var(--card-dark);
+  border: 1px solid var(--line-faint);
+}
+.card-dark p.muted {
+  color: var(--fog);
+}
+
+/* Botones */
+.btn {
+  border: 0;
+  border-radius: var(--r-btn);
+  padding: 16px 24px;
+  min-height: 48px;
+  font-weight: 600;
+  letter-spacing: 0.016em;
+  transition:
+    background-color 0.15s ease,
+    transform 0.1s ease;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--snow);
+  padding: 20px 24px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+.btn-primary:disabled {
+  background: var(--dim);
+  color: var(--snow);
+  cursor: not-allowed;
+}
+.btn-white {
+  background: var(--snow);
+  color: var(--chrome);
+  border: 1px solid var(--chrome);
+}
+.btn-white:hover {
+  background: var(--snow-hover);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--snow);
+  border: 1px solid var(--snow);
+}
+.btn-ghost:hover {
+  background: var(--fill-soft);
+}
+.btn-sm {
+  padding: 12px 16px;
+  min-height: 44px;
+  font-size: 14px;
+}
+.btn-icon {
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+.btn-icon[aria-pressed='true'] {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+.btn-xl {
+  font-size: 28px;
+  padding: 24px 40px;
+  justify-self: center;
+}
+
+/* Formularios */
+.input {
+  width: 100%;
+  background: var(--glass);
+  border: 1px solid var(--line-medium);
+  border-radius: var(--r-btn);
+  padding: 12px 16px;
+  min-height: 48px;
+  color: var(--snow);
+  font-size: 16px;
+}
+.input::placeholder {
+  color: var(--placeholder);
+}
+.input:focus {
+  border-color: var(--snow);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--line-soft);
+}
+.code-input {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 32px;
+  letter-spacing: 0.3em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.input-num {
+  max-width: 120px;
+}
+.input-xl {
+  font-size: 24px;
+}
+textarea.input {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pick,
+.swatch {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--r-btn);
+  border: 2px solid transparent;
+  background: var(--glass-light);
+  font-size: 26px;
+  display: grid;
+  place-items: center;
+}
+.swatch {
+  background: var(--c);
+  border-radius: 104px;
+}
+.pick.on,
+.swatch.on {
+  border-color: var(--snow);
+  box-shadow: inset 0 0 0 3px var(--glass-strong);
+}
+
+.seg {
+  display: flex;
+  gap: 4px;
+  background: var(--glass-strong);
+  padding: 4px;
+  border-radius: var(--r-btn);
+  width: fit-content;
+  flex-wrap: wrap;
+}
+.seg button {
+  border: 0;
+  background: transparent;
+  border-radius: 9px;
+  padding: 12px 16px;
+  min-height: 44px;
+  color: var(--fog);
+  font-weight: 600;
+}
+.seg button.on {
+  background: var(--snow);
+  color: var(--chrome);
+}
+
+.letters-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.letters-toggle button {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--line-soft);
+  background: transparent;
+  color: var(--greyple);
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-decoration: line-through;
+}
+.letters-toggle button.on {
+  background: var(--snow);
+  color: var(--chrome);
+  text-decoration: none;
+}
+
+/* Jugadores */
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 104px;
+  background: color-mix(in srgb, var(--c) 30%, transparent);
+  border: 2px solid var(--c);
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+}
+.avatar.big {
+  width: 88px;
+  height: 88px;
+  font-size: 52px;
+  border-width: 3px;
+}
+.players {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: var(--r-card);
+  background: var(--fill-faint);
+  border: 2px solid transparent;
+  min-height: 52px;
+}
+.player.turn {
+  border-color: var(--snow);
+  background: var(--fill-medium);
+}
+.player.out {
+  opacity: 0.5;
+}
+.player.out .pname {
+  text-decoration: line-through;
+}
+.player.off .avatar {
+  filter: grayscale(1);
+}
+.pname {
+  flex: 1;
+  min-width: 0;
+  color: var(--snow);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tag {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 104px;
+  background: var(--fill-medium);
+  color: var(--fog);
+}
+.cards {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 22px;
+  color: var(--snow);
+}
+.cards small {
+  font-size: 14px;
+  color: var(--fog);
+}
+.x {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--fog);
+  font-size: 24px;
+}
+.x:hover {
+  background: var(--fill-soft);
+  color: var(--snow);
+}
