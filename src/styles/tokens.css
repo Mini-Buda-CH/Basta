@@ -1,0 +1,68 @@
+/* Variables de diseño. Estilo del DESIGN.md: fondo índigo, títulos en mayúsculas y un solo acento rojo. */
+
+:root {
+  /* Colores */
+  --cosmic: #0e0f2d;
+  --snow: #ffffff;
+  --fog: #babcd9;
+  --greyple: #99aab5;
+  --dim: #50555f;
+  --chrome: #23272a;
+  --accent: #de2761;
+  --accent-dark: #b81d4e;
+  --green: #57f287;
+  --orange: #fda220;
+  --card-dark: #181a45;
+  --card-dark-2: #22255c;
+
+  /* Fondo de las tarjetas */
+  --purple-start: #5b2a9e;
+  --purple-end: #a83aa0;
+  --green-start: #0f6b4a;
+  --green-end: #1f9d64;
+  --orange-start: #a8401a;
+  --orange-end: #cf6a1a;
+
+  /* Brillo del fondo de la página */
+  --halo-violet: #2a1f6b;
+  --halo-blue: #1b2a6b;
+
+  /* Estados de botones y teclas */
+  --snow-hover: #e9e9f2;
+  --key-hover: #ffe1ea;
+  --key-used: #a3a7cc;
+  --key-depth: rgba(14, 15, 45, 0.25);
+
+  /* Líneas */
+  --line-faint: rgba(255, 255, 255, 0.08);
+  --line-soft: rgba(255, 255, 255, 0.25);
+  --line-medium: rgba(255, 255, 255, 0.35);
+
+  /* Rellenos claros */
+  --fill-faint: rgba(255, 255, 255, 0.05);
+  --fill-soft: rgba(255, 255, 255, 0.1);
+  --fill-medium: rgba(255, 255, 255, 0.12);
+
+  /* Capas oscuras translúcidas */
+  --glass-light: rgba(14, 15, 45, 0.45);
+  --glass: rgba(14, 15, 45, 0.55);
+  --glass-strong: rgba(14, 15, 45, 0.6);
+
+  /* Texto de ejemplo en los campos */
+  --placeholder: rgba(255, 255, 255, 0.6);
+
+  /* Acentos */
+  --accent-tint: rgba(222, 39, 97, 0.2);
+  --text-shadow: rgba(0, 0, 0, 0.8);
+
+  /* Fuentes */
+  --font-display: 'Nunito', ui-rounded, system-ui, sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Bordes redondeados */
+  --r-btn: 12px;
+  --r-card: 16px;
+  --r-panel: 24px;
+
+  color-scheme: dark;
+}
